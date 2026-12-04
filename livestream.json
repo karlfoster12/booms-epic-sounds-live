@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "live": true,
-  "title": "BoomEpicKill - MAGIC PURE DOMINATION!",
-  "category": "Old School RuneScape",
-  "message": "BoomEpicKill is live: BoomEpicKill - MAGIC PURE DOMINATION!",
-  "wentLiveAt": "2026-12-04T01:07:04Z"
+  "live": false,
+  "title": "",
+  "category": "",
+  "message": "",
+  "wentLiveAt": ""
 }
